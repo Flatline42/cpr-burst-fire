@@ -1,0 +1,19 @@
+{
+  "name": "Burst Fire Mods",
+  "sorting": "a",
+  "folder": null,
+  "type": "Item",
+  "_id": "wkpWItDzDByRHD4Y",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.0",
+    "createdTime": 1723078320321,
+    "modifiedTime": 1797103846865,
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!wkpWItDzDByRHD4Y"
+}

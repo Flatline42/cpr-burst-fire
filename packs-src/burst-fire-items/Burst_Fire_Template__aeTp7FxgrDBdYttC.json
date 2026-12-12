@@ -1,0 +1,170 @@
+{
+  "name": "Burst Fire # (Template)",
+  "type": "itemUpgrade",
+  "img": "modules/cpr-burst-fire/art/corner-explosion.svg",
+  "system": {
+    "weaponSkill": "",
+    "fireModes": {
+      "autoFire": 0,
+      "suppressiveFire": false
+    },
+    "damage": "1d6",
+    "damageCrit": {
+      "threshold": 0,
+      "count": 2,
+      "bonus": 5
+    },
+    "rof": 1,
+    "isRanged": false,
+    "unarmedAutomaticCalculation": true,
+    "attackmod": 0,
+    "critFailEffect": "jammed",
+    "canIgnoreArmor": true,
+    "ignoreArmorPercent": 50,
+    "ignoreBelowSP": 0,
+    "description": {
+      "value": "<p><em>This item is a template to configure however many rounds you wish a gun to fire in a burst. To use, duplicate this item, then go to settings for the new item and change the name of the title to \"Burst Fire #\" where the # is how many <strong>total</strong> shots you wish the burst to fire. Install on gun as normal. To avoid breaking the Burst Fire module, install only one upgrade named \"Burst Fire\" per weapon.</em> </p><p></p><p>A weapon upgrade to designate a # round burst fire in the gun it's installed in. This upgrade does nothing on it's own and is only used in conjunction with the Burst Fire module.</p>"
+    },
+    "favorite": false,
+    "ignoredByBrowser": false,
+    "sources": [],
+    "installedItems": {
+      "allowed": false,
+      "allowedTypes": [
+        "itemUpgrade"
+      ],
+      "list": [],
+      "usedSlots": 0,
+      "slots": 3
+    },
+    "revealed": true,
+    "usage": "toggled",
+    "isElectronic": false,
+    "providesHardening": false,
+    "installLocation": "mall",
+    "size": 0,
+    "usesType": "magazine",
+    "magazine": {
+      "value": 0,
+      "max": 0
+    },
+    "ammoVariety": [],
+    "concealable": {
+      "concealable": false,
+      "isConcealed": false
+    },
+    "price": {
+      "market": 0
+    },
+    "handsReq": 0,
+    "modifiers": {
+      "secondaryWeapon": {
+        "configured": false
+      },
+      "attackmod": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "damage": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "rof": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "magazine": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "sdp": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "seats": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "speedCombat": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "slots": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "bodySp": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "headSp": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "shieldHp": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "Wardrobe & Style": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "cool": {
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      }
+    },
+    "type": "weapon",
+    "weaponType": "",
+    "dvTable": "",
+    "source": {
+      "book": "",
+      "page": 0
+    },
+    "brand": "BurstFlex"
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "core": {},
+    "cyberpunk-red-core": {
+      "_migration": {
+        "previous": "24",
+        "current": 37
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.0",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "createdTime": 1723078334009,
+    "modifiedTime": 1797103846865,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "aeTp7FxgrDBdYttC",
+  "sort": 0,
+  "_key": "!items!aeTp7FxgrDBdYttC"
+}

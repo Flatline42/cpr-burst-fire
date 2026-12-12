@@ -5,8 +5,8 @@
 <p>&nbsp;</p>
 <p>Requirements:</p>
 <ul>
-    <li>Burst Fire Mode 1.3.2 is compatible with Foundry V12. V11 compatibility has been dropped. For v11 compatibility please use v1.2.0 version</li>
-    <li>Cyberpunk Red Core System v0.92 or later. </li>
+    <li>Burst Fire Mode 1.4.0 is compatible with Foundry V13. V12 compatibility has been dropped. For v12 compatibility please use v1.3.2.</li>
+    <li>Cyberpunk Red Core System v0.93 or later. </li>
 </ul>
 <p>&nbsp;</p>
 <p>Installation:</p>

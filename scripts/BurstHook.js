@@ -1,5 +1,5 @@
 Hooks.once("ready", () => {
-  console.info("🎯 Burst Fire Module Script Loaded (v12)");
+  console.info("🎯 Burst Fire Module Script Loaded (v13)");
  });
 
 Hooks.on("createChatMessage", async function (message) {

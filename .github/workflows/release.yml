@@ -36,6 +36,7 @@ jobs:
           zip -r ./cpr-burst-fire.zip \
             module.json \
             scripts/ \
+            art/ \
             packs/
 
       - name: Create Release
